@@ -500,12 +500,15 @@ The application will work fast and smoothly.
 
 We have used a few data to maintain efficiency. The system won’t lag. 
 
+
 **Safety:** 
+
 Data in the database of the system should not be lost or damaged.
 
-***
+
 
 **Privacy:** 
+
 Personal data will not be disclosed to anyone.
 
 
