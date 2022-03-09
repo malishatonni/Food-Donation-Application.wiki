@@ -34,3 +34,4 @@ We can document our source code following this process.
 
 **Sample code and its documentation:**
 
+![](![Screenshot_3](https://user-images.githubusercontent.com/100336874/157424321-d9a082a2-67d3-4d50-9a40-d5595448be60.png))
