@@ -32,9 +32,9 @@
 **Actions**
 =======
 
-1.	Research on coding standard.
+1.	Research on coding standards.
 
-2.	Research on documentation tool named VSdocman.
+2.	Research on documentation tool named Swagger.
 
 |Action  | Allocated Team Members | Deadline   |
 |--------|------------------------|------------|
