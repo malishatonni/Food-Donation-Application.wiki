@@ -6,17 +6,17 @@ Swagger takes the manual work out of API documentation, with a range of solution
 
 **Importance?**
 
-We can automatically build beautiful and interactive API documentation by reading our API's structure. We can also automatically generate client
+We can automatically build beautiful and interactive API documentation by reading our API's structure. We can also automatically generate 
 
-libraries for our API in many languages and explore other possibilities like automated testing.
+client libraries for our API in many languages and explore other possibilities like automated testing.
 
 **Which tool?**
 
-In our project, we choose Swagger as our documentation tool. Swagger UI offers a web-based UI that provides information about the service, using the 
+In our project, we choose Swagger as our documentation tool. Swagger UI offers a web-based UI that provides information about the service, using 
 
-generated OpenAPI specification. Both Swashbuckle and NSwag include an embedded version of Swagger UI, so that it can be hosted in our ASP.NET Core app
+the generated OpenAPI specification. Both Swashbuckle and NSwag include an embedded version of Swagger UI, so that it can be hosted in our ASP.NET Core 
 
-using a middleware registration call.
+app using a middleware registration call.
 
 **Important Links:**
 
