@@ -6,8 +6,8 @@ Swagger takes the manual work out of API documentation, with a range of solution
 
 **Importance?**
 
-By reading our API’s structure, we can automatically build beautiful and interactive API documentation. We can also automatically generate client
- 
+We can automatically build beautiful and interactive API documentation by reading our API's structure. We can also automatically generate client
+
 libraries for our API in many languages and explore other possibilities like automated testing.
 
 **Which tool?**
